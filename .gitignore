@@ -11,8 +11,8 @@ env/
 # Streamlit
 .streamlit/secrets.toml
 
-# Data files (large / sensitive — commit samples only)
-data.csv
+# Data files
+# data.csv  ← included in repo for Streamlit Cloud deployment
 
 # OS
 .DS_Store
